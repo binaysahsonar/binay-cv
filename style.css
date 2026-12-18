@@ -1,0 +1,762 @@
+/* ======================================
+   BINAY SAH SONAR - CV WEBSITE
+   External CSS
+====================================== */
+
+
+/* 1. General CSS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: whitesmoke;
+    color: darkslategray;
+    line-height: 1.7;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.container {
+    width: 90%;
+    max-width: 1120px;
+    margin: auto;
+}
+
+section {
+    scroll-margin-top: 85px;
+}
+
+
+/* 2. Header and Navigation */
+
+.site-header {
+    background-color: midnightblue;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar {
+    min-height: 72px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    color: white;
+    font-size: 27px;
+    font-weight: bold;
+}
+
+.logo span {
+    color: turquoise;
+}
+
+.nav-links {
+    display: flex;
+    gap: 25px;
+}
+
+.nav-links a {
+    color: white;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: turquoise;
+}
+
+
+/* 3. Home / Hero Section */
+
+.hero {
+    background-color: darkslategray;
+    color: white;
+    padding: 90px 0;
+}
+
+.hero-content {
+    display: grid;
+    grid-template-columns: 1.4fr 0.8fr;
+    align-items: center;
+    gap: 60px;
+}
+
+.eyebrow {
+    color: turquoise;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.hero h1 {
+    font-size: 60px;
+    line-height: 1.2;
+    margin-bottom: 18px;
+}
+
+.hero h1 span {
+    color: turquoise;
+}
+
+.hero h2 {
+    color: lightcyan;
+    font-size: 21px;
+    font-weight: normal;
+    margin-bottom: 17px;
+}
+
+.hero-description {
+    color: lightgray;
+    max-width: 570px;
+    font-size: 16px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 14px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+
+/* 4. Buttons */
+
+.btn {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    gap: 9px;
+    padding: 12px 21px;
+    border-radius: 7px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-primary {
+    background-color: turquoise;
+    color: black;
+    border: 1px solid turquoise;
+}
+
+.btn-primary:hover {
+    background-color: aquamarine;
+    transform: translateY(-2px);
+}
+
+.btn-outline {
+    color: white;
+    border: 1px solid white;
+}
+
+.btn-outline:hover {
+    color: turquoise;
+    border-color: turquoise;
+}
+
+
+/* 5. Profile Photograph */
+
+.profile-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+.profile-frame {
+    width: 280px;
+    height: 320px;
+    padding: 9px;
+    border: 2px solid turquoise;
+    border-radius: 150px 150px 28px 28px;
+    background-color: slategray;
+}
+
+.profile-image {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    border-radius: 145px 145px 22px 22px;
+}
+
+.photo-caption {
+    color: lightcyan;
+    font-size: 13px;
+}
+
+
+/* 6. Common Section Styles */
+
+.section {
+    padding: 85px 0;
+}
+
+.section-alt {
+    background-color: aliceblue;
+}
+
+.section-heading {
+    margin-bottom: 38px;
+}
+
+.section-label {
+    color: teal;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 7px;
+}
+
+.section-heading h2 {
+    color: midnightblue;
+    font-size: 34px;
+}
+
+
+/* 7. About Section */
+
+.about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+}
+
+.about-card {
+    background-color: white;
+    padding: 30px;
+    border: 1px solid lightgray;
+    border-radius: 12px;
+}
+
+.about-card h3 {
+    color: midnightblue;
+    font-size: 19px;
+    margin-bottom: 17px;
+}
+
+.about-card p {
+    color: slategray;
+    font-size: 14px;
+    margin-bottom: 14px;
+}
+
+.personal-details p {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+}
+
+.personal-details i {
+    color: teal;
+    min-width: 17px;
+    margin-top: 5px;
+}
+
+.personal-details strong {
+    color: midnightblue;
+}
+
+.personal-details a {
+    color: teal;
+    overflow-wrap: anywhere;
+}
+
+
+/* 8. Career Objective */
+
+.objective-card {
+    background-color: midnightblue;
+    color: white;
+    padding: 35px;
+    border-radius: 12px;
+    border-left: 5px solid turquoise;
+    display: flex;
+    gap: 25px;
+    align-items: flex-start;
+}
+
+.objective-card p {
+    font-size: 16px;
+}
+
+.objective-icon {
+    color: turquoise;
+    font-size: 30px;
+}
+
+
+/* 9. Education Table */
+
+.table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+    background-color: white;
+    border-radius: 12px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 650px;
+}
+
+th, td {
+    padding: 17px 19px;
+    text-align: left;
+    border-bottom: 1px solid lightgray;
+    font-size: 14px;
+}
+
+th {
+    background-color: midnightblue;
+    color: white;
+}
+
+td {
+    color: slategray;
+}
+
+tbody tr:hover {
+    background-color: aliceblue;
+}
+
+.education-note {
+    margin-top: 16px;
+    color: slategray;
+    font-size: 13px;
+}
+
+
+/* 10. Technical Skills */
+
+.skills-card {
+    background-color: white;
+    border: 1px solid lightgray;
+    border-radius: 12px;
+    padding: 15px 30px;
+}
+
+.skills-list {
+    list-style: none;
+}
+
+.skills-list li {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 19px 5px;
+    border-bottom: 1px solid lightgray;
+    font-weight: bold;
+}
+
+.skills-list li:last-child {
+    border-bottom: none;
+}
+
+.skill-number {
+    color: teal;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+
+/* 11. Projects Section */
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.project-card {
+    background-color: white;
+    padding: 27px;
+    border: 1px solid lightgray;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    transition: 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px lightgray;
+}
+
+.project-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.project-tag {
+    color: teal;
+    background-color: lightcyan;
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-size: 10px;
+    font-weight: bold;
+}
+
+.project-icon {
+    color: teal;
+    font-size: 23px;
+}
+
+.project-card h3 {
+    color: midnightblue;
+    font-size: 18px;
+    margin-bottom: 12px;
+}
+
+.project-card p {
+    color: slategray;
+    font-size: 14px;
+    margin-bottom: 22px;
+    flex-grow: 1;
+}
+
+.project-card dl {
+    border-top: 1px solid lightgray;
+    padding-top: 15px;
+}
+
+.project-card dt {
+    color: midnightblue;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.project-card dd {
+    color: teal;
+    font-size: 13px;
+}
+
+
+/* 12. Hobbies and Languages */
+
+.interests-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+}
+
+.interest-card {
+    background-color: white;
+    padding: 30px;
+    border-radius: 12px;
+    border: 1px solid lightgray;
+}
+
+.interest-card i {
+    color: teal;
+    font-size: 25px;
+    margin-bottom: 13px;
+}
+
+.interest-card h3 {
+    color: midnightblue;
+    font-size: 19px;
+    margin-bottom: 16px;
+}
+
+.interest-card ul {
+    padding-left: 20px;
+    color: slategray;
+}
+
+.interest-card li {
+    padding: 5px 0;
+    font-size: 14px;
+}
+
+
+/* 13. Contact Section */
+
+.contact-intro {
+    color: slategray;
+    margin-top: 10px;
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: 0.8fr 1.2fr;
+    gap: 30px;
+}
+
+.contact-info {
+    background-color: midnightblue;
+    color: white;
+    padding: 32px;
+    border-radius: 12px;
+}
+
+.contact-info h3 {
+    font-size: 22px;
+    margin-bottom: 24px;
+}
+
+.contact-info p {
+    color: lightgray;
+    display: flex;
+    gap: 12px;
+    margin-bottom: 20px;
+    font-size: 14px;
+}
+
+.contact-info i {
+    color: turquoise;
+    margin-top: 5px;
+}
+
+.contact-form {
+    background-color: white;
+    padding: 30px;
+    border: 1px solid lightgray;
+    border-radius: 12px;
+}
+
+.contact-form label {
+    display: block;
+    color: midnightblue;
+    font-size: 13px;
+    font-weight: bold;
+    margin-bottom: 7px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid silver;
+    border-radius: 7px;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    margin-bottom: 19px;
+    outline: none;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    border-color: teal;
+}
+
+.contact-form textarea {
+    resize: vertical;
+}
+
+.contact-form button {
+    border: none;
+}
+
+.form-note {
+    color: slategray;
+    font-size: 11px;
+    margin-top: 12px;
+}
+
+
+/* 14. Footer */
+
+.site-footer {
+    background-color: black;
+    color: lightgray;
+    padding: 30px 0;
+    text-align: center;
+}
+
+.footer-logo {
+    color: white;
+    font-size: 27px;
+    font-weight: bold;
+}
+
+.footer-logo span {
+    color: turquoise;
+}
+
+.footer-content p {
+    font-size: 13px;
+    margin-bottom: 5px;
+}
+
+.copyright {
+    color: silver;
+    font-size: 12px !important;
+}
+
+
+/* 15. Tablet Responsive Design */
+
+@media (max-width: 900px) {
+
+    .hero-content {
+        gap: 35px;
+    }
+
+    .profile-frame {
+        width: 235px;
+        height: 280px;
+    }
+
+    .projects-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .nav-links {
+        gap: 15px;
+    }
+
+}
+
+
+/* 16. Mobile Responsive Design */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+        padding: 13px 0;
+        gap: 8px;
+    }
+
+    .nav-links {
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 10px 17px;
+    }
+
+    .nav-links a {
+        font-size: 12px;
+    }
+
+    .hero {
+        padding: 55px 0 65px;
+    }
+
+    .hero-content {
+        grid-template-columns: 1fr;
+        text-align: center;
+        gap: 35px;
+    }
+
+    /* Move photograph above text on mobile */
+    .profile-wrapper {
+        order: -1;
+    }
+
+    .hero-text {
+        order: 1;
+    }
+
+    .hero-description {
+        margin: auto;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .profile-frame {
+        width: 205px;
+        height: 240px;
+    }
+
+    .about-grid,
+    .interests-grid,
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .projects-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .section {
+        padding: 65px 0;
+    }
+
+}
+
+
+/* 17. Small Mobile Screens */
+
+@media (max-width: 480px) {
+
+    .container {
+        width: 91%;
+    }
+
+    .hero h1 {
+        font-size: 39px;
+    }
+
+    .hero h2 {
+        font-size: 17px;
+    }
+
+    .hero-description {
+        font-size: 14px;
+    }
+
+    .section-heading h2 {
+        font-size: 28px;
+    }
+
+    .projects-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .about-card,
+    .project-card,
+    .interest-card,
+    .contact-info,
+    .contact-form {
+        padding: 22px;
+    }
+
+    .objective-card {
+        padding: 23px;
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .skills-card {
+        padding: 10px 17px;
+    }
+
+    .skills-list li {
+        gap: 12px;
+        font-size: 13px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+    }
+
+    .hero-buttons .btn {
+        width: 100%;
+    }
+
+    .nav-links {
+        gap: 8px 13px;
+    }
+
+}
